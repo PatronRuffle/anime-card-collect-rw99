@@ -1,4 +1,4 @@
-#  
+#  anime card collection Scripts ultimate is the best anime card collection Script, featuring auto-farm and auto-upgrade. Safe and powerful for all your
 
 
 
